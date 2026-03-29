@@ -1,11 +1,10 @@
 <h1 align="center">Hi, I'm Swati Singh</h1>
 <h3 align="center">Cloud Enthusiast | Azure Certified | Software Developer</h3>
 
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?lines=Azure+Certified+Developer;Cloud+%26+DevOps+Enthusiast;AI+%26+Backend+Developer;Building+Scalable+Systems&center=true&width=500&height=50">
 </p>
-
----
 
 ## 🧠 About Me
 An innovative and developing software engineer with a strong interest in cloud infrastructure and
@@ -74,7 +73,7 @@ environments
 
 ## 📫 Connect with Me
 - 📧 Email: swatijhts@gmail.com  
-- 💼 LinkedIn: [https://www.linkedin.com/in/swati-singh-765766309]  
+- 💼 LinkedIn: https://www.linkedin.com/in/swati-singh-765766309  
 - 💻 GitHub: https://github.com/swati-singh0109  
 
 ---
