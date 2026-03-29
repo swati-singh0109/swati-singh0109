@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Swati Singh</h1>
+<h1 align="center">Hi, I'm Swati Singh</h1>
 <h3 align="center">Cloud Enthusiast | Azure Certified | Software Developer</h3>
 
 <p align="center">
@@ -8,9 +8,10 @@
 ---
 
 ## 🧠 About Me
-- 🎓 B.Tech CSE Student 
-- ☁️ Azure Certified (AZ-900, AZ-104, AI-900)
-- 💻 Passionate about **Cloud Infrastructure & Scalable Systems**
+An innovative and developing software engineer with a strong interest in cloud infrastructure and
+scalable application development. Passionate about problem solving and an active learner who contin-
+uously explores new technologies to build efficient, reliable solutions and grow in real-world engineering
+environments
 
 
 ---
@@ -18,7 +19,6 @@
 ## 🚀 Projects
 
 
----
 
 ### 🔹 AI-Based Civic Issue Monitoring System
 - Tech: React, Tailwind CSS, Roboflow, Geolocation API  
@@ -64,14 +64,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
-
----
 
 ## 🏆 Achievements & Activities
 - 🏀 National-Level Basketball Player  
@@ -82,8 +74,8 @@
 
 ## 📫 Connect with Me
 - 📧 Email: swatijhts@gmail.com  
-- 💼 LinkedIn: [Your LinkedIn Link]  
-- 💻 GitHub: https://github.com/YOUR_USERNAME  
+- 💼 LinkedIn: [https://www.linkedin.com/in/swati-singh-765766309]  
+- 💻 GitHub: https://github.com/swati-singh0109  
 
 ---
 
